@@ -4,7 +4,7 @@
 |-|-|-|-|
 |POST|`/builder/api/v0.1/build/coiled-coil`|Submits a build job for a single model.|[Link](#post-builderapiv01buildcoiled-coil)|
 
-## `/builder/api/v0.1/build/coiled-coil`
+## `/builder/api/v0.1/build/coiled-coil` Endpoint
 
 ### Body
 
@@ -47,8 +47,6 @@ The body of the request should be JSON and expects a single field, `Parameters`,
 ```
 
 ### `curl` Examples
-
-#### CCTri
 
 A trimeric coiled coil.
 
@@ -94,8 +92,6 @@ curl --location --request POST "http://coiledcoils.chm.bris.ac.uk/ccbuilder2/bui
        }'
 
 ```
-
-#### CCDi
 
 A dimeric coiled coil.
 ```
