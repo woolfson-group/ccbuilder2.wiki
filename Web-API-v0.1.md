@@ -2,7 +2,7 @@
 
 |Method|URL|Purpose|Details|
 |-|-|-|-|
-|POST|`/builder/api/v0.1/build/coiled-coil`|Submits a build job for a single model.|[Link](#post-builderapiv01buildcoiled-coil)|
+|POST|`/builder/api/v0.1/build/coiled-coil`|Submits a build job for a single model.|[Link](#builderapiv01buildcoiled-coil-endpoint)|
 
 ## `/builder/api/v0.1/build/coiled-coil` Endpoint
 
