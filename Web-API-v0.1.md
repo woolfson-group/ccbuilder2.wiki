@@ -53,6 +53,31 @@ The body of the request should be JSON and expects a single field, `Parameters`,
 }
 ```
 
+### Response
+
+The body of response is JSON and contains the model (`pdb`, a PDB format string) and various scoring metrics including the BUDE energy (`score`, a float).
+
+```json
+{
+  "helix_type": "ALPHA",
+  "knob_ids": [
+    [
+      "A",
+      "5"
+    ],
+    ...
+    [
+      "C",
+      "23"
+    ]
+  ],
+  "mean_rpt_value": 3.6034828742538,
+  "model_id": "5ae982e60150dc000caf1021",
+  "pdb": "HEADER ISAMBARD Model...",
+  "score": -388.61611514213
+}
+```
+
 ### `curl` Examples
 
 A trimeric coiled coil.
@@ -176,4 +201,62 @@ The body of the request should be JSON and expects a single field, `Parameters`,
     }
   ]
 }
+```
+
+### Response
+
+The body of response is JSON and contains the model (`pdb`, a PDB format string) and various scoring metrics including the BUDE energy (`score`, a float).
+
+```json
+{
+  "helix_type": "COLLAGEN", 
+  "knob_ids": [], 
+  "mean_rpt_value": 3.3271884351049152, 
+  "model_id": "5af589090150dc0045081ded", 
+  "pdb": "HEADER ISAMBARD Model...", 
+  "score": -172.4616750283151
+}
+```
+
+### `curl` Examples
+
+```bash
+curl --location --request POST "http://coiledcoils.chm.bris.ac.uk/ccbuilder2/builder/api/v0.1/build/collagen" \
+         --header "Content-Type: application/json" \
+         --data '{
+         "Parameters": [
+           {
+             "Radius": 3.34,
+             "Pitch": 59.4,
+             "Interface Angle": 20.2,
+             "Sequence": "GPPGPPGPPGPPGPPGPPGPPGPPGPP",
+             "Register": "a",
+             "Super-Helical Rotation": 0,
+             "Orientation": false,
+             "Z-Shift": 0,
+             "Linked SHR": true
+           },
+           {
+             "Radius": 3.34,
+             "Pitch": 59.4,
+             "Interface Angle": 20.2,
+             "Sequence": "GPPGPPGPPGPPGPPGPPGPPGPPGPP",
+             "Register": "a",
+             "Super-Helical Rotation": 0,
+             "Orientation": false,
+             "Z-Shift": 0,
+             "Linked SHR": true
+           },
+           {
+             "Radius": 3.34,
+             "Pitch": 59.4,
+             "Interface Angle": 20.2,
+             "Sequence": "GPPGPPGPPGPPGPPGPPGPPGPPGPP",
+             "Register": "a",
+             "Super-Helical Rotation": 0,
+             "Orientation": false,
+             "Z-Shift": 0,
+             "Linked SHR": true
+           }
+         ]
 ```
