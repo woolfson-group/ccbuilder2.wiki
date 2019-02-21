@@ -1,9 +1,14 @@
 ## Endpoints
 
+URL: `http://coiledcoils.chm.bris.ac.uk/ccbuilder2`
+
 |Method|URL|Purpose|Details|
 |-|-|-|-|
-| POST | `/builder/api/v0.1/build/coiled-coil` | Submits a build job for a single coiled coil. | [Link](#builderapiv01buildcoiled-coil-endpoint)|
-| POST | `/builder/api/v0.1/build/collagen` | Submits a build job for a single collagen triple helix. | [Link](#builderapiv01buildcollagen-endpoint)|
+| POST | `/builder/api/v0.1/build/coiled-coil` | Submits a build job for a single coiled coil. | [Link](#builderapiv01buildcoiled-coil-endpoint) |
+| POST | `/builder/api/v0.1/build/collagen` | Submits a build job for a single collagen triple helix. | [Link](#builderapiv01buildcollagen-endpoint) |
+| POST | `/builder/api/v0.1/optimise/model` | Submits a job to optimise the parameters of a model. | [Link]() |
+| GET | `/builder/api/v0.1/optimise/check-job-status?opt-job-id=:job-id` | Gets the status of an optimisation job. | [Link]() |
+| GET | `/builder/api/v0.1/optimise/retrieve-opt-job?opt-job-id=:job-id` | Retrieves an optimised model. | [Link]() |
 
 ---
 
@@ -259,4 +264,5 @@ curl --location --request POST "http://coiledcoils.chm.bris.ac.uk/ccbuilder2/bui
              "Linked SHR": true
            }
          ]
+       }'
 ```
