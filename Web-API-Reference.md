@@ -3,4 +3,4 @@ The modelling API used by CCBuilder2 is exposed through the web. This enables pr
 ## Versions
 ### Latest
 
-[[v0.1 | wiki/Web A]]
+[[Web API v0.1]]
