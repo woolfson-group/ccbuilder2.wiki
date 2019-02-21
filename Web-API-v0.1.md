@@ -5,6 +5,8 @@
 | POST | `/builder/api/v0.1/build/coiled-coil` | Submits a build job for a single coiled coil. | [Link](#builderapiv01buildcoiled-coil-endpoint)|
 | POST | `/builder/api/v0.1/build/collagen` | Submits a build job for a single collagen triple helix. | [Link](#builderapiv01buildcollagen-endpoint)|
 
+---
+
 ## `/builder/api/v0.1/build/coiled-coil` Endpoint
 
 ### Body
